@@ -188,27 +188,20 @@ export default function Hero() {
               </div>
 
               {/* Portrait Pedestal */}
-              <div className="relative mt-5 flex min-h-[340px] items-center justify-center overflow-hidden rounded-2xl border border-[#DCEEFB]/15 bg-[radial-gradient(circle_at_50%_18%,rgba(229,192,123,0.16),rgba(193,0,22,0.08)_40%,rgba(8,12,24,0.96)_76%)] p-6">
-                <div
-                  aria-hidden="true"
-                  className="bg-architectural-grid absolute inset-0 opacity-60"
-                />
-
-                {/* Giant subtle watermark behind 3D avatar */}
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 top-6 select-none text-center font-display text-7xl font-extrabold tracking-[0.22em] text-white/[0.05]"
-                >
-                  NOOR
-                </span>
-
+              <div className="relative mt-5 flex h-[350px] items-center justify-center overflow-hidden rounded-2xl border border-[#DCEEFB]/15 bg-[#020305] sm:h-[380px]">
                 {!avatarError ? (
-                  <img
-                    src={PROFILE.avatarUrl}
-                    alt="Harnoor Singh 3D Avatar"
-                    onError={() => setAvatarError(true)}
-                    className="relative z-10 max-h-[300px] w-auto object-contain drop-shadow-[0_24px_38px_rgba(0,0,0,0.85)] transition-transform duration-500 hover:scale-[1.03]"
-                  />
+                  <>
+                    <img
+                      src={PROFILE.avatarUrl}
+                      alt="Harnoor Singh Portrait"
+                      onError={() => setAvatarError(true)}
+                      className="relative z-10 h-full w-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
+                    />
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-[#060913]/85 via-transparent to-[#060913]/20"
+                    />
+                  </>
                 ) : (
                   <div className="relative z-10 flex flex-col items-center justify-center py-12 text-center">
                     <div className="flex h-28 w-28 items-center justify-center rounded-full border border-[#22D3EE]/40 bg-[#22D3EE]/10 font-display text-4xl font-extrabold text-[#F5F3EE]">

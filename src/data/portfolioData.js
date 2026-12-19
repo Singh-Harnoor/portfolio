@@ -8,7 +8,7 @@ export const PROFILE = {
   story:
     'With a background in Computer Science, AI engineering, and luxury fashion design, Harnoor has redefined what it means to be a multi-hyphenate creator in the modern world. From building intelligent systems that can feel your emotions to constructing handcrafted couture fashion campaigns, he thrives in paradoxes — the elegant and the efficient, the abstract and the applied.',
   quote: '“Innovation starts where convention ends.”',
-  avatarUrl: './assets/Noor_3d.png',
+  avatarUrl: './assets/profile.jpg',
   aiosUrl: 'https://singh-harnoor.github.io/AIos/',
   locations: ['Toronto, Canada', 'Enschede, Netherlands'],
   email: 'harnoorsohal249@gmail.com',
