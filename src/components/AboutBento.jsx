@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Brain, Code2, Cpu, Globe2, Palette, Quote } from 'lucide-react';
+import { Brain, Code2, Cpu, Database, Globe2, Quote } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 const PILLARS = [
@@ -23,9 +23,9 @@ const PILLARS = [
     accent: 'text-emerald-300',
   },
   {
-    icon: Palette,
-    title: 'Design & Creative Direction',
-    desc: 'Background in luxury fashion design translated into editorial UI/UX, Figma systems, and brand craft.',
+    icon: Database,
+    title: 'Big Data & Automation',
+    desc: 'Statistical modeling, SQL & Neo4j databases, Selenium browser automation, and cloud-ready workflows.',
     accent: 'text-rose-300',
   },
 ];
@@ -48,8 +48,8 @@ export default function AboutBento() {
             </h2>
           </div>
           <p className="max-w-md text-sm text-slate-400">
-            Working across computer science, AI engineering, and luxury fashion
-            design.
+            Working across artificial intelligence, big data science, and
+            full-stack software engineering.
           </p>
         </div>
 
@@ -76,9 +76,10 @@ export default function AboutBento() {
             <div className="mt-8 flex flex-wrap gap-2.5 border-t border-white/[0.08] pt-6">
               {[
                 'Computer Science',
-                'AI Engineering',
-                'Luxury Fashion Design',
-                'Human-AI Interaction',
+                'AI & ML Engineering',
+                'Big Data Science',
+                'Full-Stack & Embedded',
+                'Selenium Automation',
                 'Public Speaking (SIBOS)',
               ].map((tag) => (
                 <span

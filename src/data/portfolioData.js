@@ -1,12 +1,12 @@
 export const PROFILE = {
   monogram: 'NOOR',
   fullName: 'Harnoor Singh',
-  roles: ['Creative Technologist', 'ML Engineer', 'Software Engineer'],
-  headline: 'Engineering intelligent systems with couture-level craft.',
+  roles: ['AI & ML Engineer', 'Software Engineer', 'Big Data Science'],
+  headline: 'Building intelligent AI systems, scalable software, and data-driven products.',
   intro:
-    "A creative technologist. A visionary. A problem-solver. Harnoor Singh is not just a developer — he's a bridge between aesthetic and logic.",
+    'An AI & ML engineer and software builder focused on turning complex algorithms, data, and hardware into reliable, human-centered systems.',
   story:
-    'With a background in Computer Science, AI engineering, and luxury fashion design, Harnoor has redefined what it means to be a multi-hyphenate creator in the modern world. From building intelligent systems that can feel your emotions to constructing handcrafted couture fashion campaigns, he thrives in paradoxes — the elegant and the efficient, the abstract and the applied.',
+    'With an Honours Computer Science foundation from York University and graduate studies in Big Data Science at Kozminski University, Harnoor builds across the full technical stack — from real-time emotion-aware NLP assistants and predictive machine learning models to cross-platform web/mobile apps, Selenium automation, and embedded systems.',
   quote: '“Innovation starts where convention ends.”',
   avatarUrl: './assets/profile.jpg',
   aiosUrl: 'https://singh-harnoor.github.io/AIos/',
@@ -211,9 +211,9 @@ const totalSeconds = computed(() =>
     domainLabel: 'Full-Stack & Mobile',
     tier: 'Core Mastery',
     tagline: 'Foundation of web structure and styling. Key to responsive design.',
-    fileName: 'couture-grid.css',
+    fileName: 'responsive-grid.css',
     language: 'css',
-    snippet: `.editorial-showcase {
+    snippet: `.engineering-showcase {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: clamp(1rem, 2.5vw, 2rem);
@@ -305,12 +305,12 @@ endmodule`,
     language: 'prolog',
     snippet: `% Symbolic knowledge base & inference rules
 skill_domain(harnoor, ai_engineering).
-skill_domain(harnoor, creative_technology).
-skill_domain(harnoor, luxury_design).
+skill_domain(harnoor, machine_learning).
+skill_domain(harnoor, systems_engineering).
 
-visionary_creator(Person) :-
+full_stack_ai_engineer(Person) :-
     skill_domain(Person, ai_engineering),
-    skill_domain(Person, luxury_design).`,
+    skill_domain(Person, systems_engineering).`,
     relatedProjects: ['sibos-ai'],
   },
   {
@@ -415,13 +415,13 @@ echo "✓ Workspace verified and ready for release"`,
     name: 'Figma & Adobe Suite',
     domain: 'design-collab',
     domainLabel: 'Design & Leadership',
-    tier: 'Couture UI/UX',
+    tier: 'Product UI/UX',
     tagline: 'UI/UX tools for design and prototyping.',
     fileName: 'design-tokens.json',
     language: 'json',
     snippet: `{
   "brand": "NOOR",
-  "direction": "Editorial Couture meets Intelligent Systems",
+  "direction": "Human-Centered AI & Engineering Interfaces",
   "palette": {
     "obsidian": "#050609",
     "alabaster": "#F5F3EE",

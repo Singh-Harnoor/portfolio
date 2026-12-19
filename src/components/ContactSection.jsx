@@ -86,9 +86,9 @@ export default function ContactSection() {
                 </span>
               </h2>
               <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-300">
-                Looking for an AI / ML Engineer, Software Engineer, or Creative
-                Technologist? Feel free to reach out — always happy to chat
-                about interesting roles, projects, or ideas.
+                Looking for an AI / ML Engineer, Software Engineer, or Big Data
+                Scientist? Feel free to reach out — always happy to chat about
+                interesting roles, projects, or engineering ideas.
               </p>
 
               {/* Primary Email Copy + Mailto Pill */}

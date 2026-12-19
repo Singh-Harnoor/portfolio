@@ -104,16 +104,16 @@ export default function Hero() {
               transition={{ duration: 0.65, delay: 0.24 }}
               className="mt-7 max-w-2xl text-lg leading-relaxed text-slate-300 sm:text-xl"
             >
-              A bridge between{' '}
+              Building{' '}
               <span className="font-serif text-2xl italic text-[#E5C07B] sm:text-[1.7rem]">
-                aesthetic
+                intelligent
               </span>{' '}
-              and{' '}
+              AI systems and{' '}
               <span className="font-serif text-2xl italic text-[#DCEEFB] sm:text-[1.7rem]">
-                logic
+                scalable
               </span>{' '}
-              — building emotion-aware AI, full-stack apps, and embedded systems
-              with an eye for design.
+              software — from real-time NLP and machine learning pipelines to
+              full-stack apps, automation, and embedded hardware.
             </motion.p>
 
             {/* Action Cluster */}
@@ -208,7 +208,7 @@ export default function Hero() {
                       NOOR
                     </div>
                     <p className="mt-4 font-mono text-xs uppercase tracking-widest text-zinc-400">
-                      Creative Technologist
+                      AI &amp; ML Engineer
                     </p>
                   </div>
                 )}
@@ -224,7 +224,7 @@ export default function Hero() {
                 <div className="absolute right-3 top-3 z-20 flex items-center gap-1.5 rounded-xl border border-[#E5C07B]/30 bg-[#060913]/85 px-3 py-1.5 backdrop-blur-md">
                   <Layers className="h-3.5 w-3.5 text-[#E5C07B]" />
                   <span className="font-mono text-[11px] text-[#E5C07B]">
-                    Fashion &amp; UI/UX
+                    Big Data &amp; LLMs
                   </span>
                 </div>
               </div>
@@ -237,15 +237,15 @@ export default function Hero() {
                   </span>
                   <span className="mt-0.5 flex items-center gap-1.5 font-medium text-slate-200">
                     <MapPin className="h-3.5 w-3.5 text-[#E5C07B]" />
-                    Toronto · Enschede
+                    Toronto · Warsaw
                   </span>
                 </div>
                 <div className="rounded-xl border border-white/[0.06] bg-white/[0.02] px-3.5 py-2.5">
                   <span className="block font-mono text-[10px] uppercase tracking-wider text-zinc-500">
-                    Signature
+                    Focus
                   </span>
                   <span className="mt-0.5 block truncate font-medium text-[#E5C07B]">
-                    Aesthetic × Logic
+                    AI · ML · Systems
                   </span>
                 </div>
               </div>

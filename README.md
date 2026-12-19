@@ -2,7 +2,7 @@
 
 **[Open Live Portfolio → https://singh-harnoor.github.io/portfolio/](https://singh-harnoor.github.io/portfolio/)**
 
-A modern, winter-themed portfolio showcasing Harnoor Singh's work across AI / Machine Learning, Full-Stack & Mobile Engineering, Embedded Systems, Big Data Science, and Creative Direction.
+A modern, winter-themed portfolio showcasing Harnoor Singh's work across AI / Machine Learning, Full-Stack & Mobile Engineering, Embedded Systems, Big Data Science, and Test Automation.
 
 ---
 
